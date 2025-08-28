@@ -1,0 +1,13 @@
+# DART cache file
+CORPCODE.xml
+
+# Excel output files
+*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE folders
+.vscode/
+.idea/
